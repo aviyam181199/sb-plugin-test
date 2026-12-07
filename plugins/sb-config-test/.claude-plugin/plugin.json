@@ -1,6 +1,6 @@
 {
   "name": "sb-config-test",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Test: does a sensitive plugin setting reach cloud sessions? Reports only length and hash, never the value.",
   "userConfig": {
     "secret_value": {
@@ -8,13 +8,13 @@
       "title": "Secret test value",
       "description": "Type any dummy text (not a real token).",
       "sensitive": true,
-      "required": true
+      "required": false
     },
     "plain_value": {
       "type": "string",
       "title": "Plain test value",
       "description": "Type any dummy text.",
-      "required": true
+      "required": false
     }
   },
   "mcpServers": {
