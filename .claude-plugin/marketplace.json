@@ -1,0 +1,11 @@
+{
+  "name": "sb-test",
+  "owner": { "name": "Switchboard tests" },
+  "plugins": [
+    {
+      "name": "sb-config-test",
+      "source": "./plugins/sb-config-test",
+      "description": "Test: does a sensitive plugin setting reach cloud sessions?"
+    }
+  ]
+}
